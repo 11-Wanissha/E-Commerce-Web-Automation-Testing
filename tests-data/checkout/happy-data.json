@@ -1,0 +1,55 @@
+{
+  "url": {
+    "home": "https://practicesoftwaretesting.com/"
+  },
+
+  "login": {
+    "email": "weerapat@gmail.com",
+    "password": "Ocean88#Wave"
+  },
+
+  "products": 
+    {
+      "product1": "Slip Joint Pliers"
+    }
+,
+
+  "shippingAddress": {
+    "country": {
+      "label": "Thailand",
+      "value": "TH"
+    },
+    "postalCode": "10230",
+    "houseNumber": "34",
+    "street": "Lat Phrao Road",
+    "city": "Bangkok",
+    "state": "Bangkok"
+  },
+
+  "payment": {
+    "method": {
+      "label": "Credit Card",
+      "value": "credit-card"
+    },
+    "cardNumber": "5555-5555-5555-4444",
+    "expirationDate": "08/2029",
+    "cvv": "456",
+    "cardHolderName": "Weerapat"
+  },
+  
+  "postalCases": [
+    {
+      "title": "postal code length below maximum limit (9 characters)",
+      "postalCode": "102309876"
+    },
+    {
+      "title": "postal code length equal maximum limit (10 characters).",
+      "postalCode": "1023098765"
+    }
+],
+
+  "expected": {
+    "addToCartMessage": "Product added to shopping cart.",
+    "paymentSuccessMessage": "Payment was successful"
+  }
+}
