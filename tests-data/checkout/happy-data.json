@@ -1,6 +1,7 @@
 {
   "url": {
-    "home": "https://practicesoftwaretesting.com/"
+    "home": "https://practicesoftwaretesting.com/",
+    "login": "https://practicesoftwaretesting.com/auth/login"
   },
 
   "login": {
