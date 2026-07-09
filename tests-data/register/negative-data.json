@@ -1,0 +1,164 @@
+{
+  "url": {
+    "registerURL" : "https://practicesoftwaretesting.com/auth/register",
+    "loginURL" : "https://practicesoftwaretesting.com/auth/login"
+  },
+  "title": {
+    "title" : "Register - Practice Software Testing - Toolshop - v5.0"
+  },
+  "validUser": {
+    "firstname": "kyrie",
+    "lastname": "adison",
+    "dateOfBirth": "2001-11-17",
+    "country": {
+      "label": "Thailand",
+      "value": "TH"
+    },
+    "postalCode": "20130",
+    "houseNumber": "38",
+    "street": "Sodsai",
+    "city": "Chonburi",
+    "state": "Chonburi",
+    "phone": "08734362325",
+    "email": "bonus@gmail.com",
+    "password": "65433233!@Ww"
+  },
+
+  "emptyFirstName": {
+    "title" : "empty first name",
+    "firstname": "",
+    "error-locator": "first-name-error",
+    "expected": "First name is required"
+  },
+
+  "emptyLastName": {
+    "title" : "empty last name",
+    "lastname": "",
+    "error-locator": "last-name-error",
+    "expected": "Last name is required" 
+  },
+
+  "emptyEmail": {
+    "title" : "empty email",
+    "email": "",
+    "error-locator": "email-error",
+    "expected": "Email is required"
+  },
+
+  "emptyPassword": {
+    "title" : "empty password",
+    "password": "",
+    "error-locator": "password-error",
+    "expected": "Password is required Password must be minimal 6 characters long. Password can not include invalid characters."
+  },
+
+  "futureDateOfBirth": {
+    "title": "future date of birth",
+    "dateOfBirth": "2028-11-17",
+    "error-locator": "register-error", 
+    "expected": "Customer must be 18 years old."
+  },
+
+  "duplicateEmail": {
+    "title": "duplicate email",
+    "email": "weerapat@gmail.com",
+    "error-locator": "register-error", 
+    "expected": "A customer with this email address already exists."
+  },
+
+  "invalidEmail": [
+  {
+    "title": "email without @",
+    "email": "wintergmail.com",
+    "error-locator": "email-error",
+    "expected": "Email format is invalid"
+  },
+  {
+    "title": "email without domain",
+    "email": "winter@",
+    "error-locator": "email-error",
+    "expected": "Email format is invalid"
+  },
+  {
+    "title": "email without local part",
+    "email": "@gmail.com",
+    "error-locator": "email-error",
+    "expected": "Email format is invalid"
+  },
+  {
+    "title": "email contains space",
+    "email": "winter gmail@gmail.com",
+    "error-locator": "email-error",
+    "expected": "Email format is invalid"
+  },
+  {
+    "title": "email contains multiple @",
+    "email": "winter@@gmail.com",
+    "error-locator": "email-error",
+    "expected": "Email format is invalid"
+  },
+  {
+    "title": "email without @ and domain",
+    "email": "winter.com",
+    "error-locator": "email-error",
+    "expected": "Email format is invalid"
+  },
+  {
+    "title": "email uses # instead of @",
+    "email": "winter#gmail.com",
+    "error-locator": "email-error",
+    "expected": "Email format is invalid"
+  }
+],
+ 
+    "weakPassword": [
+  {
+    "title": "password less than minimum length",
+    "password": "Wi2@ter",
+    "error-locator": "password-error",
+    "expected": "Password must be minimal 6 characters long."
+  },
+  {
+    "title": "password without uppercase",
+    "password": "winter2026!",
+    "error-locator": "password-error",
+    "expected": "Password can not include invalid characters."
+  },
+  {
+    "title": "password without lowercase",
+    "password": "WINTER2026!",
+    "error-locator": "password-error",
+    "expected": "Password can not include invalid characters."
+  },
+  {
+    "title": "password without number",
+    "password": "WinterSnow!",
+    "error-locator": "password-error",
+    "expected": "Password can not include invalid characters."
+  },
+  {
+    "title": "password without special character",
+    "password": "Winter2026",
+    "error-locator": "password-error",
+    "expected": "Password can not include invalid characters."
+  },
+  {
+    "title": "password contains only letters",
+    "password": "WinterSnow",
+    "error-locator": "password-error",
+    "expected": "Password can not include invalid characters."
+  },
+  {
+    "title": "password contains only numbers",
+    "password": "20262026",
+    "error-locator": "password-error",
+    "expected": "Password can not include invalid characters."
+  },
+  {
+    "title": "password contains only special characters",
+    "password": "!@#$%^&*",
+    "error-locator": "password-error",
+    "expected": "Password can not include invalid characters."
+  }
+]
+} 
