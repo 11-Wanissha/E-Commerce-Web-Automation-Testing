@@ -1,0 +1,26 @@
+{
+  "url": {
+    "registerURL" : "https://practicesoftwaretesting.com/auth/register",
+    "loginURL" : "https://practicesoftwaretesting.com/auth/login"
+  },
+  "title": {
+    "title" : "Register - Practice Software Testing - Toolshop - v5.0"
+  },
+  "validUser": {
+    "firstname": "kyrie",
+    "lastname": "adison",
+    "dateOfBirth": "2001-11-17",
+    "country": {
+      "label": "Thailand",
+      "value": "TH"
+    },
+    "postalCode": "20130",
+    "houseNumber": "38",
+    "street": "Sodsai",
+    "city": "Chonburi",
+    "state": "Chonburi",
+    "phone": "08734362325",
+    "email": "vipawee@gmail.com",
+    "password": "65433233!@Ww"
+  }
+}
