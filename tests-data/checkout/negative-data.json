@@ -1,0 +1,110 @@
+{
+  "url": {
+    "home": "https://practicesoftwaretesting.com/"
+  },
+
+  "login": {
+    "email": "weerapat@gmail.com",
+    "password": "Ocean88#Wave"
+  },
+
+  "products": {
+    "product1": "Slip Joint Pliers",
+    "product2": "Bolt Cutters"
+  },
+
+  "shippingAddress": {
+    "country": {
+      "label": "Thailand",
+      "value": "TH"
+    },
+    "postalCode": "10230",
+    "houseNumber": "34",
+    "street": "Lat Phrao Road",
+    "city": "Bangkok",
+    "state": "Bangkok"
+  },
+  "emptyLogin": [
+    {
+      "title": "empty email",
+      "field": "email",
+      "value": "",
+      "error-locator": "email-error",
+      "expected": "Email is required"
+    },
+    { 
+      "title": "empty password",
+      "field": "password",
+      "value": "",
+      "error-locator": "password-error",
+      "expected": "Password is required"
+    }
+  ],
+  "emptyFields": [
+    {
+      "title": "empty postal code",
+      "field": "postalCode",
+      "value": ""
+    },
+    {
+      "title": "empty house number",
+      "field": "houseNumber",
+      "value": ""
+    },
+    {
+      "title": "empty street",
+      "field": "street",
+      "value": ""
+    },
+    {
+      "title": "empty city",
+      "field": "city",
+      "value": ""
+    },
+    {
+      "title": "empty state",
+      "field": "state",
+      "value": ""
+    }
+  ],
+  "lengthCases": [
+    {
+      "title": "postal code length above maximum limit (11 characters)",
+      "field": "postalCode",
+      "value": "10230987654",
+      "hasAlert": true,
+      "expected": "The postcode field must not be greater than 10 characters."
+    },
+    {
+      "title": "house number length above maximum limit (11 characters)",
+      "field": "houseNumber",
+      "value": "34545237894",
+      "hasAlert": true,
+      "expected": " The house number field must not be greater than 10 characters."
+    },
+    {
+      "title": "street length above maximum limit (71 characters)",
+      "field": "street",
+      "value": "123 Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok, Thailand Apt111",
+      "hasAlert": false 
+    },
+    {
+      "title": "city length above maximum limit (41 characters)",
+      "field": "city",
+      "value": "Bangkok Metropolitan Administration Area",
+      "hasAlert": false
+    },
+    {
+      "title": "state length above maximum limit (41 characters).",
+      "field": "state",
+      "value": "Krung Thep Maha Nakhon Metropolitan Area",
+      "hasAlert": false
+    }
+  ],
+  "expected": {
+    "addToCartMessage": "Product added to shopping cart.",
+    "deleteProductMessage": "Product deleted.",
+    "cartEmptyMessage": "The cart is empty. Nothing to display",
+    "paymentSuccessMessage": "Payment was successful"
+}
+}
